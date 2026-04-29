@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="15 exercices de recherche cybersécurité par tranches d'âge pour le TP Médiateur Numérique niveau 5 — Arrêté 20 mai 2025 — MODE 83 Draguignan">
+  <meta name="keywords" content="exercices, cybersécurité, médiateur numérique, MODE 83, draguignan, formation, ressources, activités, recherche, compétences numériques">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Jean-Claude Lugo, MODE 83 Draguignan">
+  <meta name="theme-color" content="#141418">
+  
+  <meta property="og:title" content="15 Exercices cybersécurité — médiateur numérique | MODE 83">
+  <meta property="og:description" content="15 exercices de recherche cybersécurité par tranches d'âge pour le TP Médiateur Numérique niveau 5 — Arrêté 20 mai 2025 — MODE 83 Draguignan">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Favicon inline SVG (pas de 404) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
+
+
+  <title>15 Exercices cybersécurité — Médiateur Numérique | MODE 83</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    
+  </style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<nav class="topbar">
+  <div class="container-fluid px-0">
+    <div class="topbar-inner">
+      <div class="tb-logo">CYBER<span>SEC</span></div>
+      <div class="tb-center" style="color: #f5f5f5;">TP Médiateur Numérique — Niveau 5 — Arrêté 20/05/2025 — Cybersécurité des publics — MODE 83</div>
+      <div class="tb-right">
+        <button class="tb-btn" onclick="expandAll()" style="color: #f5f5f5;"><i class="fas fa-expand-alt"></i> Tout déplier</button>
+        <button class="tb-btn orange" onclick="window.print()" style="color: #f5f5f5;"><i class="fas fa-print"></i> Imprimer</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="wrapper">
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-bg-text" aria-hidden="true">CYBER</div>
+    <div class="hero-line">TP Médiateur Numérique — Niveau 5 — <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051647355" target="_blank" rel="noopener noreferrer" style="color: var(--orange);" title="Cliquez ici pour en savoir plus sur cet arrêté du 20 mai 2025">NSF 335</a> <span class="blink">█</span></div>
+    <h1 class="hero-title">
+      15 EXERCICES<br>DE <span class="accent">RECHERCHE</span>
+      <span class="sub-line">
+          Cybersécurité des publics — Promotion <span id="promoYears"></span> — MODE 83 Draguignan
+      </span>
+    </h1>
+    <p class="hero-desc">Dossier de recherche guidée exclusivement centré sur la <strong>cybersécurité</strong> telle que le médiateur numérique doit la maîtriser et la transmettre à ses différents publics, en conformité avec le référentiel officiel issu de l'<strong>Arrêté du 20 mai 2025</strong>.</p>
+    <div class="hero-chips">
+      <div class="hero-chip"><i class="fas fa-file-certificate"></i><span style="color: #fff;">CCP 1 — Accompagner vers l'autonomie numérique</span></div>
+      <div class="hero-chip"><i class="fas fa-users"></i><strong>4 tranches d'âge</strong><span style="color: #fff;">couvertes</span></div>
+      <div class="hero-chip"><i class="fas fa-shield-alt"></i><strong>15 exercices</strong><span style="color: #fff;">cybersécurité</span></div>
+      <div class="hero-chip"><i class="fas fa-clock"></i><span style="color: #fff;">~<strong>45h</strong> de travail de recherche</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="container py-4">
+  <!-- AGE LEGEND -->
+  <div class="age-legend mb-4">
+    <div class="age-legend-title" style="color: #f5f5f5;"><i class="fas fa-palette me-2"></i>Code couleur — Publics cibles</div>
+    <div class="age-pills">
+      <div class="age-pill ap-enfant"><i class="fas fa-child"></i> 6–12 ans — Enfants</div>
+      <div class="age-pill ap-ado"><i class="fas fa-user-graduate"></i> 13–17 ans — Adolescents</div>
+      <div class="age-pill ap-adulte"><i class="fas fa-briefcase"></i> 18–59 ans — Adultes</div>
+      <div class="age-pill ap-senior"><i class="fas fa-user-clock"></i> 60+ ans — Seniors</div>
+      <div class="age-pill ap-tous"><i class="fas fa-globe"></i> Tous publics</div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <!-- SIDEBAR -->
+    <div class="col-xl-3 d-none d-xl-block">
+      <div class="sidebar">
+        <div class="sidebar-head"><i class="fas fa-list-ul"></i> Navigation</div>
+        <div class="sidebar-body">
+          <!-- Links generated by JS -->
+          <div id="sb-links"></div>
+        </div>
+        <div class="sidebar-prog">
+          <div class="sp-label"><span>Complétés</span><strong id="sb-pct">0 / 15</strong></div>
+          <div class="sp-track"><div class="sp-fill" id="sbFill"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="col-xl-9" id="main-col">
+
+     <!-- FILTER BAR -->
+    <div class="filter-bar">
+      <span class="fb-label">Public :</span>
+
+      <button class="fb-btn active all" onclick="filterCards('all',this)">
+        <span class="emoji">🌐</span> Tous
+      </button>
+
+      <button class="fb-btn enfant" onclick="filterCards('enfant',this)">
+        <span class="emoji">🧒</span> Enfants
+      </button>
+
+      <button class="fb-btn ado" onclick="filterCards('ado',this)">
+        <span class="emoji">🧑</span> Ados
+      </button>
+
+      <button class="fb-btn adulte" onclick="filterCards('adulte',this)">
+        <span class="emoji">👨</span> Adultes
+      </button>
+
+      <button class="fb-btn senior" onclick="filterCards('senior',this)">
+        <span class="emoji">👴</span> Seniors
+      </button>
+
+      <button class="fb-btn tous" onclick="filterCards('tous',this)">
+        <span class="emoji">🌍</span> Tous publics
+      </button>
+
+      <div class="search-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchIn" placeholder="Rechercher…" oninput="doSearch(this.value)" />
+      </div>
+    </div>
+
+      <!-- ═══════════════════════════════════
+           GROUP : ENFANTS 6-12 ans
+      ═══════════════════════════════════ -->
+      <div class="theme-header th-enfant" id="grp-enfant">
+  
+        <div class="th-num">01</div>
+
+        <div class="th-info">
+          <div class="th-kicker">
+            <i class="fas fa-child me-1"></i>
+            Public cible — 6 à 12 ans
+          </div>
+
+          <div class="th-title">
+            Cybersécurité pour les enfants : jeux, écrans et premiers dangers numériques
+          </div>
+        </div>
+
+        <div class="th-icon">🧒</div>
+
+      </div>
+
+      <!-- EX 1 -->
+      <div class="ex-card c-enfant" id="ex-1" data-pub="enfant">
+        <div class="ex-head" onclick="toggle(1)">
+          <div class="ex-num-box"><div class="n">01</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-enfant"><i class="fas fa-child"></i> 6–12 ans</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Arnaques sur les jeux vidéo en ligne : identifier, expliquer et prévenir</div>
+            <div class="ex-tags">
+              <span class="tag">Phishing ludique</span><span class="tag">V-Bucks / Robux</span>
+              <span class="tag">Faux sites</span><span class="tag">Ingénierie sociale</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-1" onclick="event.stopPropagation();markDone(1)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-1">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Accueillir et diagnostiquer — Préparer et animer des actions de médiation individuelles et collectives</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Une école primaire de votre commune vous demande d'intervenir auprès de classes de CM1-CM2 sur les dangers des jeux vidéo en ligne. <br> Les enfants jouent principalement à Fortnite, Roblox et Minecraft et reçoivent régulièrement des messages promettant des "cadeaux gratuits" en jeu.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Recherchez les <strong>5 arnaques les plus courantes ciblant les enfants joueurs</strong> (faux générateurs de V-Bucks, faux mods Minecraft, phishing Steam/Roblox…). <br> Pour chacune, décrivez précisément le mécanisme d'arnaque et les données volées.</li>
+            <li>Quels sont les <strong>signaux d'alarme</strong> qu'un enfant de 8-12 ans peut apprendre à reconnaître ? <br> Formulez une liste de <em>5 règles d'or</em> simples, avec des mots adaptés à cet âge, sans jargon technique.</li>
+            <li>Recherchez des <strong>ressources pédagogiques officielles</strong> sur la cybersécurité pour les enfants (CNIL jeunes, Génération Numérique, Internet Sans Crainte, Pix…). <br> Évaluez leur pertinence pour une intervention en école primaire.</li>
+            <li>Concevez une <strong>activité interactive de 30 minutes</strong> (jeu de rôle, quiz, vrai/faux…) permettant à des enfants de CM1-CM2 de distinguer un site légitime d'un faux site de jeu. <br> Détaillez le déroulé et le matériel nécessaire.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">Internet sans crainte</div><div class="src-url"><a href="https://internetsanscrainte.fr/" target="_blank">internetsanscrainte.fr</a></div></div></li>
+                <li><div><div class="src-name">CNIL — Espace jeunes</div><div class="src-url"><a href="https://www.cnil.fr/fr/cnil-droits/droits-des-mineurs" target="_blank">cnil.fr/fr/cnil-droits/droits-des-mineurs</a></div></div></li>
+                <li><div><div class="src-name">Génération Numérique</div><div class="src-url"><a href="https://asso-generationnumerique.fr/" target="_blank">asso-generationnumerique.fr</a></div></div></li>
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url"><a href="https://cybermalveillance.gouv.fr/" target="_blank">Rapports & fiches menaces</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Fiche "5 arnaques jeux vidéo" <br> (A4 illustrée, imprimable)</li>
+                <li>Liste des 5 règles d'or en langage enfant</li>
+                <li>Plan de l'activité interactive 30 min (avec matériel)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 2 -->
+      <div class="ex-card c-enfant" id="ex-2" data-pub="enfant">
+        <div class="ex-head" onclick="toggle(2)">
+          <div class="ex-num-box"><div class="n">02</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-enfant"><i class="fas fa-child"></i> 6–12 ans</span>
+              <span class="dur-badge">⏱ 2h30</span>
+            </div>
+            <div class="ex-title">Contacts inconnus en ligne, grooming et protections à expliquer aux enfants</div>
+            <div class="ex-tags">
+              <span class="tag">Grooming</span><span class="tag">Prédateurs en ligne</span>
+              <span class="tag">Données personnelles</span><span class="tag">Contrôle parental</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-2" onclick="event.stopPropagation();markDone(2)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-2">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Préparer et animer des actions de médiation — Adapter son intervention aux publics</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Un centre de loisirs vous signale que plusieurs enfants de 9-11 ans ont reçu des messages d'adultes inconnus sur les chats intégrés à leurs jeux (Roblox, Fortnite, Discord). Les parents sont inquiets et demandent une réunion d'information pour les familles.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Définissez le concept de <strong>grooming</strong> (cyberprédation). Comment se déroule-t-il concrètement sur les plateformes de jeux en ligne ? Identifiez les phases typiques de manipulation.</li>
+            <li>Quelles <strong>données personnelles</strong> les enfants ne doivent-ils jamais divulguer en ligne ? Construisez une liste commentée et expliquez pourquoi chaque donnée est sensible (avec des exemples compréhensibles pour un enfant de 10 ans).</li>
+            <li>Quels sont les <strong>outils de contrôle parental</strong> disponibles sur les principales plateformes (Roblox, Fortnite, Discord, YouTube) et sur les appareils (iOS, Android, Windows) ? Créez un tableau comparatif de leur efficacité et facilité de mise en place.</li>
+            <li>Quels sont les <strong>recours légaux et dispositifs d'aide</strong> en France pour les familles concernées par ce type de situation ? (numéros d'urgence, signalement, rôle de la police judiciaire numérique…)</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">3018.fr</div><div class="src-url"><a href="https://e-enfance.org/besoin-daide/" target="_blank">Numérique — cyberviolences</a></div></div></li>
+                <li><div><div class="src-name">e-enfance.org</div><div class="src-url"><a href="https://e-enfance.org/" target="_blank">Association protection enfance en ligne</a></div></div></li>
+                <li><div><div class="src-name">Pharos — signalement</div><div class="src-url"><a href="https://internet-signalement.gouv.fr/" target="_blank">internet-signalement.gouv.fr</a></div></div></li>
+                <li><div><div class="src-name">CNIL — mineurs</div><div class="src-url"><a href="https://www.cnil.fr/fr/cnil-droits/droits-des-mineurs" target="_blank">cnil.fr/fr/cnil-droits/droits-des-mineurs</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Fiche "Ce que je ne dis jamais en ligne" <br> (format enfant)</li>
+                <li>Tableau comparatif des contrôles parentaux <br> (5 plateformes)</li>
+                <li>Guide de réunion parents-enfants  <br> (trame 45 min)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════
+           GROUP : ADOLESCENTS 13-17 ans
+      ═══════════════════════════════════ -->
+      <div class="theme-header th-ado" id="grp-ado">
+        <div class="th-num">02</div>
+        <div class="th-info">
+          <div class="th-kicker"><i class="fas fa-user-graduate me-1"></i>Public cible — 13 à 17 ans</div>
+          <div class="th-title">Cybersécurité pour les adolescents : réseaux sociaux, identité numérique et cyberviolences</div>
+        </div>
+        <div class="th-icon">🧑</div>
+      </div>
+
+      <!-- EX 3 -->
+      <div class="ex-card c-ado" id="ex-3" data-pub="ado">
+        <div class="ex-head" onclick="toggle(3)">
+          <div class="ex-num-box"><div class="n">03</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-ado"><i class="fas fa-user-graduate"></i> 13–17 ans</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Phishing sur les réseaux sociaux : Instagram, Snapchat, TikTok, Discord</div>
+            <div class="ex-tags">
+              <span class="tag">Phishing réseaux sociaux</span><span class="tag">Compte compromis</span>
+              <span class="tag">Faux concours</span><span class="tag">Urgence artificielle</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-3" onclick="event.stopPropagation();markDone(3)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-3">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Préparer et animer des actions de médiation — Hygiène numérique et usages sécurisés</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Une Mission Locale vous sollicite pour animer un atelier auprès de jeunes de 15-17 ans en décrochage scolaire. Plusieurs ont vu leur compte Instagram ou Snapchat piraté après avoir cliqué sur un message d'un "ami" leur promettant un abonnement gratuit ou un cadeau.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Identifiez les <strong>5 scénarios de phishing les plus courants sur les réseaux sociaux</strong> en 2024-2025 (faux supports Instagram, concours TikTok frauduleux, bots Snapchat…). Pour chacun, décrivez le piège et la conséquence réelle.</li>
+            <li>Qu'est-ce que l'<strong>authentification à deux facteurs (2FA)</strong> ? Expliquez-la de façon simple, puis montrez comment l'activer pas-à-pas sur Instagram, Snapchat et TikTok. Quelles sont les méthodes 2FA les plus sécurisées ?</li>
+            <li>Un adolescent vous dit : <em>"Mon compte a été piraté, j'ai cliqué sur un lien bizarre."</em> Rédigez un <strong>protocole de réaction en 7 étapes</strong> immédiatement applicables, adapté au vocabulaire d'un jeune de 16 ans.</li>
+            <li>Recherchez les <strong>statistiques officielles</strong> sur le piratage de comptes chez les jeunes en France (cybermalveillance.gouv.fr, rapports ANSSI 2024-2025). Quel est le profil type des victimes adolescentes ? Quels réseaux sont les plus ciblés ?</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url">Rapport annuel — statistiques</div></div></li>
+                <li><div><div class="src-name">ANSSI — guides</div><div class="src-url">anssi.fr — bonnes pratiques</div></div></li>
+                <li><div><div class="src-name">Aide officielle Instagram/TikTok</div><div class="src-url">Centres d'aide des plateformes</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Infographie "5 pièges sur les réseaux" <br> (format mobile)</li>
+                <li>Tutoriel 2FA illustré <br> (3 plateformes)</li>
+                <li>Protocole "Mon compte est piraté — que faire ?" <br> (7 étapes, langage ado)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 4 -->
+      <div class="ex-card c-ado" id="ex-4" data-pub="ado">
+        <div class="ex-head" onclick="toggle(4)">
+          <div class="ex-num-box"><div class="n">04</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-ado"><i class="fas fa-user-graduate"></i> 13–17 ans</span>
+              <span class="dur-badge">⏱ 3h30</span>
+            </div>
+            <div class="ex-title">Cyberharcèlement, sextorsion et cyberviolences entre adolescents : le cadre légal et l'accompagnement</div>
+            <div class="ex-tags">
+              <span class="tag">Cyberharcèlement</span><span class="tag">Sextorsion</span>
+              <span class="tag">Droit pénal numérique</span><span class="tag">3018</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-4" onclick="event.stopPropagation();markDone(4)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-4">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Adapter son intervention — Orienter vers les ressources adéquates</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Une conseillère d'un lycée professionnel vous contacte : une élève de 16 ans est victime de sextorsion — un inconnu menace de diffuser des photos intimes obtenues par manipulation. Vous devez aider la conseillère à comprendre la situation, orienter l'élève et proposer un atelier de prévention pour toute la classe.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Définissez précisément : <strong>cyberharcèlement, sextorsion, revenge porn, doxing</strong>. Quelle est la définition légale de chacun en droit français ? Quelles peines encourt l'auteur d'une sextorsion sur un mineur en 2025 ?</li>
+            <li>Quel est le rôle exact du <strong>3018</strong> ? Que peut faire concrètement un médiateur numérique pour orienter une victime adolescente ? Identifiez 5 structures d'aide différentes (locales ou nationales) et leur rôle spécifique.</li>
+            <li>Quelles sont les <strong>preuves numériques</strong> à conserver en cas de cyberharcèlement ? Comment réaliser une capture d'écran avec horodatage valable juridiquement ? Rédigez un protocole de conservation des preuves accessible à un adolescent.</li>
+            <li>Concevez le plan d'un <strong>atelier de prévention "Cyberviolences" de 2h</strong> pour des lycéens de 15-17 ans. Intégrez des mises en situation, des données chiffrées et le cadre légal en langage accessible. Précisez la méthode d'animation.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">3018.fr</div><div class="src-url">Numéro national cyberharcèlement</div></div></li>
+                <li><div><div class="src-name">stop-violences.gouv.fr</div><div class="src-url">Ressources officielles violences</div></div></li>
+                <li><div><div class="src-name">Légifrance</div><div class="src-url">Code pénal — art. 222-33-2-2</div></div></li>
+                <li><div><div class="src-name">Pharos</div><div class="src-url">internet-signalement.gouv.fr</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Fiche juridique "Cyberviolences et peines encourues" (langage lycéen)</li>
+                <li>Protocole "Je suis victime — 8 étapes immédiatement"</li>
+                <li>Plan de séance prévention cyberviolences 2h (lycée)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 5 -->
+      <div class="ex-card c-ado" id="ex-5" data-pub="ado">
+        <div class="ex-head" onclick="toggle(5)">
+          <div class="ex-num-box"><div class="n">05</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-ado"><i class="fas fa-user-graduate"></i> 13–17 ans</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Réputation numérique, identité en ligne et droit à l'oubli pour les adolescents</div>
+            <div class="ex-tags">
+              <span class="tag">e-réputation</span><span class="tag">Données personnelles</span>
+              <span class="tag">Droit à l'oubli</span><span class="tag">Traces numériques</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-5" onclick="event.stopPropagation();markDone(5)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-5">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Elaborer des programmes d'actions — RGPD et droits des usagers</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Un jeune de 17 ans vous consulte : des photos embarrassantes de lui (prises lors d'une soirée) circulent sur les réseaux sociaux, et il commence à recevoir des refus de stages à cause de ce que les recruteurs trouvent sur Google. Il ne sait pas quoi faire.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Qu'est-ce que la <strong>réputation numérique</strong> (ou e-réputation) ? Expliquez comment les moteurs de recherche, les réseaux sociaux et les sites tiers construisent "l'image numérique" d'une personne. Quelles traces laisse-t-on sans s'en rendre compte ?</li>
+            <li>Qu'est-ce que le <strong>droit à l'oubli</strong> et le <strong>droit à l'effacement</strong> (RGPD Art. 17) ? Comment un adolescent peut-il concrètement demander la suppression de contenu le concernant à Google, Facebook/Meta ou Instagram ? Rédigez la procédure pas-à-pas.</li>
+            <li>Qu'est-ce que le <strong>droit à l'image</strong> en France ? Dans quels cas peut-on exiger le retrait d'une photo ou d'une vidéo publiée sans accord ? Quels sont les délais et recours possibles, y compris en urgence ?</li>
+            <li>Construisez un <strong>atelier "Maître de mon identité numérique"</strong> de 90 minutes pour des adolescents de 14-17 ans : audit de son empreinte numérique, exercices de nettoyage de profil et règles de prévention pour l'avenir.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">CNIL — droits & démarches</div><div class="src-url">cnil.fr/fr/les-droits-pour-maitriser</div></div></li>
+                <li><div><div class="src-name">Google — effacement</div><div class="src-url">support.google.com/websearch</div></div></li>
+                <li><div><div class="src-name">Légifrance — Code civil</div><div class="src-url">Art. 9 — droit à l'image</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Guide "Effacer ma trace numérique" (procédures illustrées)</li>
+                <li>Fiche "Droit à l'image : mes droits en un coup d'œil"</li>
+                <li>Plan de l'atelier identité numérique 90 min</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════
+           GROUP : ADULTES 18-59 ans
+      ═══════════════════════════════════ -->
+      <div class="theme-header th-adulte" id="grp-adulte">
+        <div class="th-num">03</div>
+        <div class="th-info">
+          <div class="th-kicker"><i class="fas fa-briefcase me-1"></i>Public cible — 18 à 59 ans</div>
+          <div class="th-title">Cybersécurité pour les adultes actifs : fraudes, arnaques bancaires et protection des données</div>
+        </div>
+        <div class="th-icon">👨</div>
+      </div>
+
+      <!-- EX 6 -->
+      <div class="ex-card c-adulte" id="ex-6" data-pub="adulte">
+        <div class="ex-head" onclick="toggle(6)">
+          <div class="ex-num-box"><div class="n">06</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-adulte"><i class="fas fa-briefcase"></i> 18–59 ans</span>
+              <span class="dur-badge">⏱ 3h30</span>
+            </div>
+            <div class="ex-title">Phishing bancaire, vishing et fraudes aux virements : reconnaître, réagir, signaler</div>
+            <div class="ex-tags">
+              <span class="tag">Phishing bancaire</span><span class="tag">Vishing</span>
+              <span class="tag">Fraude virement</span><span class="tag">Faux conseiller</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-6" onclick="event.stopPropagation();markDone(6)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-6">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Préparer et animer des actions de médiation — Cybersécurité et hygiène numérique des publics</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Une Maison France Services de votre secteur vous signale une recrudescence de victimes adultes de phishing bancaire dans la commune. Trois personnes ont perdu plus de 2 000 € chacune en cliquant sur des liens frauduleux reçus par SMS se faisant passer pour le Crédit Agricole ou la Banque Postale.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Distinguez précisément : <strong>phishing (email), smishing (SMS), vishing (voix), pharming</strong>. Pour chaque type, donnez un exemple réel de message ou appel frauduleux, et les données que l'escroc cherche à obtenir.</li>
+            <li>Qu'est-ce que la <strong>fraude au faux conseiller bancaire</strong> ? Comment les escrocs usurpent-ils l'identité d'une banque au téléphone (spoofing) ? Recherchez des cas documentés en France (2024-2025) avec montants moyens détournés.</li>
+            <li>Quels sont les <strong>recours disponibles</strong> pour une victime de fraude bancaire en ligne ? (opposition carte, dépôt plainte, médiation bancaire, remboursement légal…). Quels sont les délais et les conditions de remboursement par la banque selon la loi française ?</li>
+            <li>Concevez une <strong>fiche pratique "Alerte arnaque bancaire"</strong> distribuable en Maison France Services : 5 signes d'alerte, 5 règles absolues, et les contacts d'urgence à composer. Testez sa lisibilité pour un adulte peu à l'aise avec le numérique.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url"><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/smishing-hameconnage-sms" target="_blank">Fiches pratiques phishing/smishing</a></div></div></li>
+                <li><div><div class="src-name">Banque de France</div><div class="src-url"><a href="https://www.banque-france.fr" target="_blank">banque-france.fr — fraudes bancaires</a></div></div></li>
+                <li><div><div class="src-name">33700.fr</div><div class="src-url"><a href="https://www.33700.fr" target="_blank">Signalement SMS spam/arnaque</a></div></div></li>
+                <li><div><div class="src-name">service-public.fr</div><div class="src-url"><a href="https://www.service-public.fr" target="_blank">Recours fraude — démarches</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Tableau comparatif phishing / smishing / vishing / pharming</li>
+                <li>Fiche "Alerte arnaque bancaire" (A5, imprimable, distribuable)</li>
+                <li>Fiche de recours légaux pour victime (étapes chronologiques)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 7 -->
+      <div class="ex-card c-adulte" id="ex-7" data-pub="adulte">
+        <div class="ex-head" onclick="toggle(7)">
+          <div class="ex-num-box"><div class="n">07</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-adulte"><i class="fas fa-briefcase"></i> 18–59 ans</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Ransomwares, logiciels malveillants et sécurité des données personnelles en entreprise et à la maison</div>
+            <div class="ex-tags">
+              <span class="tag">Ransomware</span><span class="tag">Malware</span>
+              <span class="tag">Sauvegarde 3-2-1</span><span class="tag">Mises à jour</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-7" onclick="event.stopPropagation();markDone(7)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-7">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Hygiène informatique — Maintenance de premier niveau — Sécurité des données</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Un micro-entrepreneur artisan (plombier, 42 ans) vous consulte car son ordinateur de travail a été bloqué par un ransomware. Un message en anglais lui demande de payer 800 € en Bitcoin pour récupérer ses devis, factures et contacts clients. Il n'a pas de sauvegarde.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Qu'est-ce qu'un <strong>ransomware</strong> ? Comment se propage-t-il (vecteurs d'infection) ? Recherchez les 3 ransomwares les plus actifs en France en 2024-2025 (selon rapports ANSSI/cybermalveillance) avec leurs caractéristiques.</li>
+            <li>Qu'est-ce que la <strong>règle de sauvegarde 3-2-1</strong> ? Expliquez-la de façon concrète pour un particulier et pour un artisan. Donnez des exemples d'outils de sauvegarde gratuits ou accessibles (Backblaze, disque externe, NAS, cloud…) avec leurs avantages et limites.</li>
+            <li>Quelles sont les <strong>12 règles d'hygiène informatique de l'ANSSI</strong> pour le grand public ? Reformulez les 5 plus importantes en langage accessible pour un artisan non-technicien, avec des actions concrètes à effectuer cette semaine.</li>
+            <li>Qu'est-ce que le site <strong>No More Ransom</strong> ? Quelles sont les options disponibles pour une victime de ransomware qui refuse de payer ? Rédigez le <em>protocole de réaction immédiate</em> (que faire dans les 2 premières heures après l'infection).</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">nomoreransom.org</div><div class="src-url"><a href="https://www.nomoreransom.org/" target="_blank">Déchiffreurs gratuits ransomware</a></div></div></li>
+                <li><div><div class="src-name">ANSSI</div><div class="src-url"><a href="https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique" target="_blank">anssi.fr — guide hygiène informatique</a></div></div></li>
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url"><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers" target="_blank">Fiche ransomware — assistance</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Guide "Sauvegarder mes données — la règle 3-2-1" (illustré)</li>
+                <li>Protocole de réaction ransomware (2h critiques)</li>
+                <li>Top 5 règles hygiène informatique (version artisan)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 8 -->
+      <div class="ex-card c-adulte" id="ex-8" data-pub="adulte">
+        <div class="ex-head" onclick="toggle(8)">
+          <div class="ex-num-box"><div class="n">08</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-adulte"><i class="fas fa-briefcase"></i> 18–59 ans</span>
+              <span class="dur-badge">⏱ 2h30</span>
+            </div>
+            <div class="ex-title">E-commerce frauduleux, faux sites de vente et arnaques aux achats en ligne</div>
+            <div class="ex-tags">
+              <span class="tag">Faux sites e-commerce</span><span class="tag">HTTPS</span>
+              <span class="tag">Leboncoin / Vinted</span><span class="tag">Paiement sécurisé</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-8" onclick="event.stopPropagation();markDone(8)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-8">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Préparer et animer des actions de médiation — Usages sécurisés des services en ligne</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Une femme de 38 ans vous contacte à votre permanence numérique : elle a commandé des chaussures sur un site qui imitait parfaitement une grande marque. Elle a payé 120 € par carte bleue et n'a jamais reçu sa commande. Le site a depuis disparu. Elle demande ce qu'elle peut faire.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Quels sont les <strong>indicateurs de fiabilité d'un site marchand</strong> ? Créez une checklist de 10 points de vérification avant tout achat en ligne (HTTPS, mentions légales, SIRET, avis vérifiés, conditions de retour…). Donnez des exemples concrets de sites légitimes vs frauduleux.</li>
+            <li>Quelles sont les <strong>arnaques spécifiques aux plateformes de seconde main</strong> (Leboncoin, Vinted, Facebook Marketplace) ? Pour chacune des 3 plateformes, identifiez les 2 arnaques les plus fréquentes et les protections disponibles.</li>
+            <li>Quels sont les <strong>recours d'une victime d'achat en ligne frauduleux</strong> ? (opposition bancaire, chargeback, dépôt de plainte, médiation consommateur, DGCCRF…). Détaillez les démarches et délais pour chaque recours.</li>
+            <li>Qu'est-ce que le <strong>signalConsommateur.fr</strong> et la <strong>DGCCRF</strong> ? Comment un médiateur numérique peut-il accompagner concrètement une victime dans ces démarches ? Rédigez le plan d'accompagnement pas-à-pas.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">signalconso.beta.gouv.fr</div><div class="src-url"><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/escroquerie-placement-financier" target="_blank">Signalement consommateurs</a></div></div></li>
+                <li><div><div class="src-name">DGCCRF</div><div class="src-url"><a href="https://www.economie.gouv.fr/dgccrf" target="_blank">economie.gouv.fr/dgccrf</a></div></div></li>
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url"><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/escroquerie-placement-financier" target="_blank">Fiche arnaques e-commerce</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Checklist "Acheter en sécurité en ligne" (10 points, A5)</li>
+                <li>Fiche arnaques par plateforme (Leboncoin, Vinted, Marketplace)</li>
+                <li>Guide recours victime e-commerce (étapes chronologiques)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════
+           GROUP : SENIORS 60+ ans
+      ═══════════════════════════════════ -->
+      <div class="theme-header th-senior" id="grp-senior">
+        <div class="th-num">04</div>
+        <div class="th-info">
+          <div class="th-kicker"><i class="fas fa-user-clock me-1"></i>Public cible — 60 ans et plus</div>
+          <div class="th-title">Cybersécurité pour les seniors : arnaques au support technique, fraudes téléphoniques et nouvelles menaces IA</div>
+        </div>
+        <div class="th-icon">👴</div>
+      </div>
+
+      <!-- EX 9 -->
+      <div class="ex-card c-senior" id="ex-9" data-pub="senior">
+        <div class="ex-head" onclick="toggle(9)">
+          <div class="ex-num-box"><div class="n">09</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-senior"><i class="fas fa-user-clock"></i> 60+ ans</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Fausses alertes virus, support technique frauduleux et prise de contrôle à distance</div>
+            <div class="ex-tags">
+              <span class="tag">Support technique frauduleux</span><span class="tag">Scareware</span>
+              <span class="tag">Prise de contrôle à distance</span><span class="tag">TeamViewer fraud</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-9" onclick="event.stopPropagation();markDone(9)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-9">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Accueillir et diagnostiquer — Adapter son langage aux publics les plus éloignés du numérique</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Votre structure reçoit régulièrement des appels de seniors affolés : un grand message rouge a envahi leur écran disant "VOTRE PC EST INFECTÉ — APPELEZ CE NUMÉRO IMMÉDIATEMENT". Certains ont appelé, donné accès à leur ordinateur à distance, et ont été prélevés de 200 à 800 € pour une "réparation" fictive.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Qu'est-ce que le <strong>scareware</strong> et le <strong>support technique frauduleux</strong> (tech support scam) ? Décrivez précisément le scénario complet d'une arnaque de ce type, de la première alerte à l'encaissement frauduleux.</li>
+            <li>Quels sont les <strong>logiciels de prise de contrôle à distance légitimes</strong> (TeamViewer, AnyDesk, Zoho Assist…) ? Comment distinguer un usage légitime d'un usage frauduleux ? Quels sont les signes qui indiquent qu'un "technicien" est en réalité un escroc ?</li>
+            <li>Rédigez un <strong>guide de 6 étapes pour un senior</strong> confronté à une fausse alerte virus sur son écran. Utilisez un langage très simple, sans jargon, avec des instructions précises (exemple : "Appuyez sur la croix rouge en haut à droite de la fenêtre"). Testez votre guide avec quelqu'un de votre entourage non technicien.</li>
+            <li>Quels organismes et numéros permettent à un senior de <strong>signaler et d'obtenir de l'aide</strong> en cas de préjudice ? (Cybermalveillance, 17, associations d'aide aux victimes…). Créez une carte de signalement de poche, imprimable format carte de visite.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url"><a href="https://www.service-public.gouv.fr/particuliers/recherche?keyword=faux+support+technique" target="_blank">Fiche support technique frauduleux</a></div></div></li>
+                <li><div><div class="src-name">Microsoft / Apple</div><div class="src-url"><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/microsoft-cybermalveillancegouvfr-parquet-paris-arnaque-faux-support-technique" target="_blank">Pages officielles "Nous ne vous appelons pas"</a></div></div></li>
+                <li><div><div class="src-name">France Victimes — 116 006</div><div class="src-url"><a href="https://www.justice.fr/je-suis-victime/116006" target="_blank">Aide aux victimes de fraude</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Guide "Fausse alerte virus — que faire ?" (6 étapes, langage senior)</li>
+                <li>Carte de signalement de poche (format carte de visite)</li>
+                <li>Affiche de prévention à afficher dans la structure d'accueil</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 10 -->
+      <div class="ex-card c-senior" id="ex-10" data-pub="senior">
+        <div class="ex-head" onclick="toggle(10)">
+          <div class="ex-num-box"><div class="n">10</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-senior"><i class="fas fa-user-clock"></i> 60+ ans</span>
+              <span class="dur-badge">⏱ 3h30</span>
+            </div>
+            <div class="ex-title">Clonage vocal par IA, romance scam et arnaques aux sentiments ciblant les seniors</div>
+            <div class="ex-tags">
+              <span class="tag">Clonage vocal IA</span><span class="tag">Romance scam</span>
+              <span class="tag">Arnaque aux sentiments</span><span class="tag">Deepfake audio</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-10" onclick="event.stopPropagation();markDone(10)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-10">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : IA générative et sécurité des publics — Adapter son intervention aux publics vulnérables</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Une retraitée de 71 ans vous consulte en pleurs : elle a envoyé 4 000 € en plusieurs virements à un homme qu'elle avait "rencontré" sur un site de rencontre pour seniors. Il se disait médecin humanitaire, la rappelait chaque soir, lui envoyait des photos… et n'existait pas. Elle vient aussi d'apprendre que l'appel "de son fils" lui demandant 600 € en urgence était peut-être une IA.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Décrivez le mécanisme complet d'un <strong>romance scam</strong> (arnaque aux sentiments) ciblant les seniors : plateformes utilisées, profils créés, scénarios types, durée moyenne, montants moyens escroqués en France. Appuyez-vous sur des données chiffrées officielles (Europol, cybermalveillance, gendarmerie).</li>
+            <li>Comment fonctionne le <strong>clonage vocal par intelligence artificielle</strong> ? Avec combien de secondes d'enregistrement est-il possible ? Quels outils sont accessibles au grand public ? Comment une victime peut-elle détecter qu'elle parle à une IA et non à son proche ?</li>
+            <li>Qu'est-ce qu'un <strong>mot de code familial</strong> anti-arnaque ? Expliquez comment le mettre en place et dans quels contextes l'utiliser. Rédigez une fiche pratique distribuable à des familles de seniors.</li>
+            <li>Quelles sont les <strong>étapes de rétablissement</strong> (psychologiques et pratiques) pour une victime de romance scam ? Quelles associations peuvent aider ? Comment le médiateur doit-il gérer cette situation sans culpabiliser la victime ?</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">Gendarmerie nationale</div><div class="src-url"><a href="https://www.gendarmerie.interieur.gouv.fr/" target="_blank">gendarmerie.interieur.gouv.fr — romance scam</a></div></div></li>
+                <li><div><div class="src-name">Europol</div><div class="src-url"><a href="https://www.europol.europa.eu/" target="_blank">europol.europa.eu — rapport fraudes</a></div></div></li>
+                <li><div><div class="src-name">France Victimes 116 006</div><div class="src-url"><a href="https://www.justice.fr/je-suis-victime/116006" target="_blank">Soutien psychologique & juridique</a></div></div></li>
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url"><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34124#:~:text=L'arnaque%20aux%20sentiments%20peut,vous%20soutirer%20de%20l'argent." target="_blank">Fiche arnaque aux sentiments</a></div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Fiche "Le mot de code anti-arnaque en famille" (format A5)</li>
+                <li>Guide "Comment détecter un appel IA cloné ?"</li>
+                <li>Protocole d'accompagnement médiateur pour victime de romance scam</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════
+           GROUP : TOUS PUBLICS
+      ═══════════════════════════════════ -->
+      <div class="theme-header th-tous" id="grp-tous">
+        <div class="th-num">05</div>
+        <div class="th-info">
+          <div class="th-kicker"><i class="fas fa-globe me-1"></i>Tous publics — Compétences transversales du médiateur</div>
+          <div class="th-title">Outils, méthodes et programmes de sensibilisation cybersécurité applicables à tous les publics</div>
+        </div>
+        <div class="th-icon">🌐</div>
+      </div>
+
+      <!-- EX 11 -->
+      <div class="ex-card c-tous" id="ex-11" data-pub="tous">
+        <div class="ex-head" onclick="toggle(11)">
+          <div class="ex-num-box"><div class="n">11</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-tous"><i class="fas fa-globe"></i> Tous publics</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Mots de passe, gestionnaires et authentification forte : enseigner les bonnes pratiques à tous</div>
+            <div class="ex-tags">
+              <span class="tag">Mots de passe forts</span><span class="tag">Gestionnaire</span>
+              <span class="tag">MFA / 2FA</span><span class="tag">Passkeys</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-11" onclick="event.stopPropagation();markDone(11)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-11">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Préparer et animer des actions de médiation — Hygiène numérique — Adapter pour tous niveaux</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Vous devez préparer un atelier transversal sur les mots de passe, à décliner en 4 versions adaptées à vos différents publics : enfants (CM2), adolescents (lycée), adultes (Pôle Emploi), seniors (EHPAD). Le principe est le même, mais l'approche pédagogique doit être radicalement différente.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Qu'est-ce qu'un <strong>mot de passe fort</strong> selon les recommandations ANSSI 2025 ? Combien de caractères minimum ? Quelle complexité ? Quelle est la différence entre un mot de passe fort et une <em>phrase de passe</em> ? Donnez des exemples concrets et mémorisables.</li>
+            <li>Recherchez et évaluez <strong>4 gestionnaires de mots de passe</strong> (Bitwarden, Dashlane, KeePass, 1Password). Pour chacun : tarif, open source ou non, stockage local ou cloud, facilité d'usage, compatibilité multiplateforme. Lequel recommanderiez-vous à chaque tranche d'âge et pourquoi ?</li>
+            <li>Qu'est-ce que les <strong>Passkeys</strong> (clés d'accès) ? Comment fonctionnent-elles ? Sur quelles plateformes sont-elles disponibles en 2025 ? Représentent-elles une réelle avancée pour la sécurité des publics non-techniciens ?</li>
+            <li>Rédigez 4 <strong>analogies pédagogiques</strong> permettant d'expliquer le principe du mot de passe sécurisé à : un enfant de 10 ans, un adolescent de 15 ans, un adulte de 45 ans, un senior de 75 ans. Chaque analogie doit être compréhensible sans aucune notion informatique.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">ANSSI — recommandations MdP</div><div class="src-url">anssi.fr/fr/securiser/reglementation</div></div></li>
+                <li><div><div class="src-name">bitwarden.com</div><div class="src-url">Gestionnaire open source</div></div></li>
+                <li><div><div class="src-name">FIDO Alliance</div><div class="src-url">fidoalliance.org — passkeys</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Tableau comparatif des 4 gestionnaires de mots de passe</li>
+                <li>4 analogies pédagogiques (une par tranche d'âge)</li>
+                <li>Fiche "Créer un mot de passe fort" (universelle, tous publics)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 12 -->
+      <div class="ex-card c-tous" id="ex-12" data-pub="tous">
+        <div class="ex-head" onclick="toggle(12)">
+          <div class="ex-num-box"><div class="n">12</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-tous"><i class="fas fa-globe"></i> Tous publics</span>
+              <span class="dur-badge">⏱ 4h</span>
+            </div>
+            <div class="ex-title">Deepfakes, désinformation algorithmique et IA générative : comprendre et enseigner la pensée critique numérique</div>
+            <div class="ex-tags">
+              <span class="tag">Deepfakes</span><span class="tag">Infox / Fake news</span>
+              <span class="tag">IA générative</span><span class="tag">Fact-checking</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-12" onclick="event.stopPropagation();markDone(12)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-12">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Élaborer des programmes d'actions — Literacy numérique — IA et pensée critique</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Lors d'un atelier multiâge (parents et enfants ensemble), vous devez expliquer comment identifier une vidéo deepfake d'un homme politique, une photo générée par IA, et un article de "presse" rédigé par un robot. Les participants ont entre 12 et 70 ans et des niveaux numériques très variables.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Définissez précisément : <strong>deepfake vidéo, deepfake audio, contenu généré par IA, manipulation d'image (shallowfake)</strong>. Citez 2 exemples documentés de chaque type ayant eu un impact public réel (politique, arnaque, réputation). Quels outils de création sont accessibles en 2025 ?</li>
+            <li>Recherchez les <strong>outils de détection de deepfakes et de contenu IA</strong> accessibles gratuitement (InVID/WeVerify, AI or Not, Hive Moderation, FotoForensics…). Évaluez chacun : efficacité, facilité d'usage, limite. Lequel recommanderiez-vous à un public non-technicien ?</li>
+            <li>Quelles sont les <strong>grandes règles du fact-checking</strong> utilisées par les journalistes professionnels (AFP Factuel, Les Décodeurs, Checknews…) ? Reformulez une méthode de vérification en <em>5 étapes simples</em>, applicable par n'importe quel public en moins de 5 minutes.</li>
+            <li>Concevez une <strong>activité de détection deepfake</strong> de 45 minutes utilisable avec un public multiâge (12-70 ans) : sélection d'exemples, déroulé, critères de détection à apprendre, conclusion pédagogique. L'activité doit être engageante et non anxiogène.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">InVID — WeVerify</div><div class="src-url">Extension navigateur détection</div></div></li>
+                <li><div><div class="src-name">AFP Factuel</div><div class="src-url">factuel.afp.com</div></div></li>
+                <li><div><div class="src-name">Décodex — Le Monde</div><div class="src-url">lemonde.fr/decodex</div></div></li>
+                <li><div><div class="src-name">CLEMI</div><div class="src-url">clemi.fr — éducation aux médias</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Tableau des outils de détection deepfake (évaluation comparative)</li>
+                <li>Méthode fact-checking en 5 étapes (format visuel)</li>
+                <li>Plan de l'activité détection deepfake 45 min (multiâge)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 13 -->
+      <div class="ex-card c-tous" id="ex-13" data-pub="tous">
+        <div class="ex-head" onclick="toggle(13)">
+          <div class="ex-num-box"><div class="n">13</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-tous"><i class="fas fa-globe"></i> Tous publics</span>
+              <span class="dur-badge">⏱ 3h</span>
+            </div>
+            <div class="ex-title">Cyberaddiction : mécanismes psychologiques, repérage et accompagnement par le médiateur numérique</div>
+            <div class="ex-tags">
+              <span class="tag">Cyberaddiction</span><span class="tag">Dopamine & algorithmes</span>
+              <span class="tag">Usage problématique</span><span class="tag">Temps d'écran</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-13" onclick="event.stopPropagation();markDone(13)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-13">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Adapter son intervention aux publics — Orienter vers les ressources — Limites du rôle du médiateur</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            Trois situations dans la même semaine : un parent vous demande de l'aide car son fils de 14 ans joue 10h par jour et ne dort plus ; une femme de 45 ans vous dit passer 6h par nuit à scroller TikTok ; un retraité de 68 ans dépense chaque semaine de l'argent réel dans un jeu de cartes en ligne. Trois profils, trois formes de cyberaddiction.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Quelle est la définition clinique de la <strong>cyberaddiction</strong> selon l'OMS (CIM-11) et le DSM-5 ? Quelles sont les formes reconnues (jeux vidéo, réseaux sociaux, achats compulsifs, pornographie…) ? Lesquelles sont officiellement classées comme troubles en 2025 ?</li>
+            <li>Comment fonctionnent les <strong>mécanismes psychologiques</strong> de dépendance numérique ? (boucle dopaminergique, variable ratio reinforcement, design persuasif, scroll infini, notifications…). Expliquez-les de façon compréhensible pour chaque tranche d'âge.</li>
+            <li>Quels sont les <strong>outils de contrôle du temps d'écran</strong> disponibles sur iOS (Screen Time), Android (Digital Wellbeing) et Windows (Family Safety) ? Créez un guide d'activation pas-à-pas pour chaque système. Quelles sont leurs limites ?</li>
+            <li>Quelles sont les <strong>limites du rôle du médiateur numérique</strong> face à une situation de cyberaddiction ? Vers quels professionnels orienter (médecin, addictologue, psychologue…) ? Quelles structures spécialisées existent en région PACA ?</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">Maison des Adolescents</div><div class="src-url">maisondesadolescents.fr</div></div></li>
+                <li><div><div class="src-name">MILDECA</div><div class="src-url">drogues.gouv.fr — addictions numériques</div></div></li>
+                <li><div><div class="src-name">OMS — CIM-11</div><div class="src-url">icd.who.int</div></div></li>
+                <li><div><div class="src-name">Addictions France</div><div class="src-url">addictions-france.org</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Fiche "Cyberaddiction : signes d'alerte par tranche d'âge"</li>
+                <li>Guide activation contrôle temps d'écran (3 OS)</li>
+                <li>Annuaire des ressources spécialisées en PACA</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 14 -->
+      <div class="ex-card c-tous" id="ex-14" data-pub="tous">
+        <div class="ex-head" onclick="toggle(14)">
+          <div class="ex-num-box"><div class="n">14</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-tous"><i class="fas fa-globe"></i> Tous publics</span>
+              <span class="dur-badge">⏱ 3h30</span>
+            </div>
+            <div class="ex-title">Signalement, ressources officielles et accompagnement des victimes de cyberattaques : le rôle précis du médiateur numérique</div>
+            <div class="ex-tags">
+              <span class="tag">Signalement</span><span class="tag">Cybermalveillance</span>
+              <span class="tag">Plainte numérique</span><span class="tag">Rôle du médiateur</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd"></div></div>
+            <button class="done-toggle" id="dt-14" onclick="event.stopPropagation();markDone(14)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-14">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 : Orienter les publics — Limites du rôle du médiateur — Réseau territorial d'acteurs</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle</div>
+            En une semaine, votre permanence numérique reçoit : une victime de ransomware, un adolescent harcelé en ligne, une senior arnaQuée par téléphone, et un adulte dont l'identité a été usurpée pour souscrire des crédits. Vous devez connaître précisément le circuit de signalement et les ressources pour chaque situation.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche</div>
+          <ol class="task-list">
+            <li>Cartographiez <strong>tous les canaux de signalement officiels</strong> en France liés à la cybersécurité : cybermalveillance.gouv.fr, Pharos (internet-signalement.gouv.fr), 3018, 33700, pre-plainte.interieur.gouv.fr, 17, 116 006… Pour chaque canal, précisez : qui peut signaler, quoi, comment, et quel est le délai de traitement.</li>
+            <li>Qu'est-ce que la <strong>pré-plainte en ligne</strong> ? Comment accompagner une victime dans cette démarche ? Quelles informations et preuves doit-elle rassembler avant de se rendre en commissariat ? Rédigez une checklist "Avant d'aller porter plainte".</li>
+            <li>Quelle est la <strong>différence exacte entre le rôle du médiateur numérique et celui d'un juriste ou d'un avocat</strong> en cas de cyberattaque ? Où s'arrête l'accompagnement du médiateur ? Quelles sont les situations où il doit impérativement orienter vers un professionnel du droit ?</li>
+            <li>Créez un <strong>tableau de bord de ressources cybersécurité</strong> à afficher dans votre structure : numéros, sites, QR codes, organismes, rangés par type de problème et par public. Ce document doit être opérationnel dès la prochaine permanence.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url">Dispositif d'assistance officiel</div></div></li>
+                <li><div><div class="src-name">pre-plainte.interieur.gouv.fr</div><div class="src-url">Pré-plainte en ligne</div></div></li>
+                <li><div><div class="src-name">internet-signalement.gouv.fr</div><div class="src-url">Pharos — signalement contenus illicites</div></div></li>
+                <li><div><div class="src-name">3018.fr / 33700.fr</div><div class="src-url">Cyberharcèlement / SMS spam</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Tableau de tous les canaux de signalement (par type & public)</li>
+                <li>Checklist "Avant de porter plainte pour cyberattaque"</li>
+                <li>Affiche "Ressources cyber" à afficher en structure (A3)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EX 15 -->
+      <div class="ex-card c-tous" id="ex-15" data-pub="tous">
+        <div class="ex-head" onclick="toggle(15)">
+          <div class="ex-num-box"><div class="n">15</div><div class="lbl">Ex.</div></div>
+          <div class="ex-title-area">
+            <div class="ex-pub-line">
+              <span class="pub-badge pub-tous"><i class="fas fa-globe"></i> Tous publics</span>
+              <span class="dur-badge">⏱ 5h</span>
+            </div>
+            <div class="ex-title">SYNTHÈSE — Concevoir un programme complet de sensibilisation cybersécurité adapté à chaque tranche d'âge</div>
+            <div class="ex-tags">
+              <span class="tag">Ingénierie pédagogique</span><span class="tag">Programme de médiation</span>
+              <span class="tag">Dossier professionnel</span><span class="tag">Évaluation d'impact</span>
+            </div>
+          </div>
+          <div class="ex-head-right">
+            <div class="diff-row"><div class="dd on"></div><div class="dd on"></div><div class="dd on"></div></div>
+            <button class="done-toggle" id="dt-15" onclick="event.stopPropagation();markDone(15)"><i class="fas fa-check"></i> Marquer fait</button>
+          </div>
+        </div>
+        <div class="ex-body" id="b-15">
+          <div class="reac-ref"><i class="fas fa-scale-balanced"></i> Réf. REAC — CCP1 complet : Diagnostic → Élaboration programme → Conception ressources → Animation → Évaluation — Alimente le Dossier Professionnel d'examen</div>
+          <div class="mise-box">
+            <div class="mise-label">📍 Mise en situation professionnelle — Exercice de synthèse</div>
+            Votre responsable vous confie la mission de concevoir le programme annuel de sensibilisation cybersécurité de votre structure pour la saison 2025-2026. Vous devez couvrir les 4 tranches d'âge rencontrées, utiliser les ressources officielles, créer des supports réutilisables et prévoir un système d'évaluation de l'impact de ces actions. Ce travail alimentera directement votre dossier professionnel d'examen.
+          </div>
+          <div class="tasks-label"><i class="fas fa-tasks me-2"></i>Consignes de recherche et de production</div>
+          <ol class="task-list">
+            <li>À partir de vos recherches dans les exercices 1 à 14, identifiez les <strong>5 thèmes cybersécurité prioritaires</strong> pour chacune des 4 tranches d'âge. Justifiez vos choix à l'aide de données statistiques officielles (cybermalveillance.gouv.fr, ANSSI, rapports sectoriels 2024-2025).</li>
+            <li>Rédigez le <strong>programme annuel de sensibilisation cybersécurité</strong> de votre structure : titre de chaque atelier, public cible, durée, objectifs opérationnels, méthode d'animation, support utilisé. Format : tableau de planification sur 12 mois, exploitable comme outil de travail réel.</li>
+            <li>Créez un <strong>kit médiateur cybersécurité</strong> synthétisant les ressources produites dans les exercices précédents : sélectionnez les 10 fiches ou supports les plus utiles, organisez-les par public et par thème, et expliquez en quoi chacun répond à une compétence du REAC Médiateur Numérique.</li>
+            <li>Concevez une <strong>grille d'évaluation d'impact</strong> de votre programme de sensibilisation cybersécurité : indicateurs quantitatifs (nombre de participants, taux de complétion…) ET qualitatifs (compétences acquises, changements de comportement mesurés à 3 mois). Appuyez-vous sur le cadre d'évaluation de la Mednum ou de l'ANCT.</li>
+          </ol>
+          <div class="info-row">
+            <div class="src-box">
+              <div class="box-label"><i class="fas fa-link me-2"></i>Sources recommandées</div>
+              <ul class="src-list">
+                <li><div><div class="src-name">cybermalveillance.gouv.fr</div><div class="src-url">Statistiques annuelles — rapports</div></div></li>
+                <li><div><div class="src-name">REAC — TP Médiateur Numérique</div><div class="src-url">travail-emploi.gouv.fr</div></div></li>
+                <li><div><div class="src-name">Mednum.coop</div><div class="src-url">Cadre d'évaluation médiation</div></div></li>
+                <li><div><div class="src-name">ANSSI — rapports annuels</div><div class="src-url">anssi.fr — panorama de la cybermenace</div></div></li>
+              </ul>
+            </div>
+            <div class="del-box">
+              <div class="box-label"><i class="fas fa-file-alt me-2"></i>Livrables attendus</div>
+              <ul class="del-list">
+                <li>Programme annuel (12 mois, 4 publics, format tableau)</li>
+                <li>Kit médiateur cybersécurité (10 fiches sélectionnées + justification REAC)</li>
+                <li>Grille d'évaluation d'impact (indicateurs quantitatifs + qualitatifs)</li>
+                <li>Note de synthèse : "Ma démarche de médiateur cybersécurité" (1 page — pour le dossier professionnel)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- col main -->
+  </div>
+</div>
+
+<!-- FOOTER -->
+</main>
+<footer class="footer">
+  <div class="container" style="color: #f5f5f5;">
+    <p><strong>MODE 83</strong> — Draguignan &nbsp;·&nbsp;
+    Titre Professionnel <strong>Médiateur Numérique</strong> — Niveau 5 — NSF 335<br>
+    Arrêté du 20 mai 2025 — NOR : TSSD2514011A — En vigueur depuis le 13 juillet 2025<br>
+    <span style="color:var(--text)">
+    15 exercices de recherche — Thème exclusif : Cybersécurité des publics — Promotion <span id="promoYearsFooter"></span>
+</span></p>
+  </div>
+</footer>
+
+
+</div><!-- wrapper -->
+
+<div id="btnTop" title="Retour en haut" aria-label="Retour en haut de la page" role="button" tabindex="0">
+  <i class="fa-solid fa-angles-up" id="btnTopIcon"></i>
+  <span id="btnTopProgress"></span>
+</div>
+
+<!-- STICKY PROGRESS -->
+<div id="stick-bar">
+  <span class="stk-label">Progression</span>
+  <div class="stk-track"><div class="stk-fill" id="stkFill"></div></div>
+  <span class="stk-count" id="stkCount">0 / 15</span>
+  <button class="stk-reset" onclick="resetAll()"><i class="fas fa-rotate-left"></i> Réinitialiser</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="js/script.js"></script>
+
+<script>
+
+</script>
+
+<script>
+
+</script>
+
+<script>
+
+</script>
+</body>
+</html>
